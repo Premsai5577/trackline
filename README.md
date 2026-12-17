@@ -134,8 +134,8 @@ flowchart LR
 ### 1. Clone & Install Dependencies
 
 ```bash
-git clone <your-public-repo-url>
-cd trackline
+git clone https://github.com/Premsai5577/trackline-mern.git
+cd trackline-mern
 npm install
 npm run install:all
 ```
